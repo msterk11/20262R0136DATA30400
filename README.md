@@ -18,7 +18,7 @@ Validation numbers are Recall@10 on held-out training instances. Kaggle numbers 
 
 | Method | Val R@10 | Kaggle R@10 |
 |---|---|---|
-| BM25 (k1=3.0, b=1.0) | 0.4854 (all 20k train) | TBD |
+| BM25 (k1=3.0, b=1.0) | 0.4854 (all 20k train) | 0.50891 |
 | Dense, zero-shot | TBD | TBD |
 | Dense, fine-tuned | TBD | TBD |
 | Hybrid (fine-tuned + BM25) | TBD | TBD |
