@@ -1,0 +1,8 @@
+data/
+emb/
+ckpt/
+outputs/
+__pycache__/
+.venv/
+*.npy
+*.ipynb_checkpoints
