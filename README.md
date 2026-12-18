@@ -38,7 +38,10 @@ They are not in this repo. No data beyond the provided files is used.
 bash run_all.sh
 ```
 This writes `outputs/2022320026_final.csv`. Intermediate files go to `emb/` and `ckpt/`.
-Fine-tuning three epochs takes roughly one to two hours on an L4.
+On an L4 the full script takes about 45 minutes (fine-tuning about 25 minutes, 1,686 steps).
+GPU training is not bit-for-bit deterministic, so a fresh run can differ slightly from the submitted file.
+A re-run of the script gave validation Recall@10 of 0.6370 (dense) and 0.7055 (hybrid), against 0.6370 and 0.7065 for the
+submitted model.
 
 ## Large files
 Trained checkpoint: TBD (external link).
