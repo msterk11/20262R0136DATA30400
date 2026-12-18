@@ -16,12 +16,13 @@ Task: given 5 reviews of one unidentified product, return 10 ranked product IDs 
 ## Results
 Validation numbers are Recall@10 on held-out training instances. Kaggle numbers are the leaderboard.
 
-| Method | Val R@10 | Kaggle R@10 |
+| Method | Val R@10 (2,000 held-out) | Kaggle R@10 |
 |---|---|---|
-| BM25 (k1=3.0, b=1.0) | 0.4854 (all 20k train) | 0.50891 |
-| Dense, zero-shot | TBD | TBD |
-| Dense, fine-tuned | TBD | TBD |
-| Hybrid (fine-tuned + BM25) | TBD | TBD |
+| BM25 (k1=3.0, b=1.0) | 0.4800 | 0.50891 |
+| Dense, zero-shot (Contriever) | 0.4100 | 0.42763 |
+| Hybrid, zero-shot (alpha 0.6) | 0.5145 | 0.53812 |
+| Dense, fine-tuned | 0.6370 | 0.65152 |
+| Hybrid, fine-tuned + BM25 (alpha 0.8), final | 0.7065 | **0.71235** |
 
 ## Environment
 - Python 3.10+, `pip install -r requirements.txt`
