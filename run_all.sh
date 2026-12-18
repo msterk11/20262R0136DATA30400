@@ -2,8 +2,9 @@
 # Reproduces the final submission. Needs a CUDA GPU (developed on an NVIDIA L4, 24GB).
 # Put catalog.json, train_gold.json, test_queries.json in ./data first.
 set -euo pipefail
-cd "$(dirname "$0")"
-export DATA_DIR=data OUT_DIR=outputs
+ROOT="$(cd "$(dirname "$0")" && pwd)"
+cd "$ROOT"
+export DATA_DIR="$ROOT/data" OUT_DIR="$ROOT/outputs"
 mkdir -p outputs emb ckpt
 cd src
 
