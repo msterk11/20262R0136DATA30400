@@ -44,7 +44,15 @@ A re-run of the script gave validation Recall@10 of 0.6370 (dense) and 0.7055 (h
 submitted model.
 
 ## Large files
-Trained checkpoint: TBD (external link).
+Trained checkpoint (the model behind the final Kaggle submission, about 400 MB):
+https://drive.google.com/file/d/1z92jIaU9bHkwfYUEp5MB2QnBr541mhTv/view?usp=sharing
+
+To skip training, unzip it in the project root (it creates `ckpt/ft1_backup/`), then:
+```
+cd src
+python dense.py encode --model ../ckpt/ft1_backup --out ../emb/ft1
+python hybrid.py --emb ../emb/ft1 --val_idx ../emb/ft1/val_idx.npy --name 2022320026_final.csv
+```
 
 ## Pretrained models and LLM usage
 Only `facebook/contriever-msmarco` is used (pretrained on Wikipedia and CCNet, fine-tuned on MS MARCO).
